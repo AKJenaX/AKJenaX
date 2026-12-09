@@ -139,7 +139,7 @@ I use AI coding tools daily (Cursor, Codex, Antigravity, Stitch for UI design) t
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-AKJenaX-181717?style=for-the-badge&logo=github)](https://github.com/AKJenaX)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://porfolio-anup.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/anup-kumar-jena-4419b2333)
 [![Email](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail)](mailto:jenaanupkumar824@gmail.com)
 
