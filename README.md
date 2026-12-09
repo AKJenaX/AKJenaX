@@ -17,7 +17,7 @@ const anup = {
   alias     : "AKJenaX",
   location  : "Bengaluru, India 🇮🇳",
   education : "B.E. CSE (IoT & Cybersecurity incl. Blockchain) @ Cambridge Institute of Technology, 2023–2027",
-  focus     : ["Backend", "IoT", "Cybersecurity", "AI/ML", "Full-Stack Dev"],
+  focus     : ["Backend", "IoT", "AI/ML", "Full-Stack Dev"],
   languages : ["Python", "JavaScript", "Java", "SQL"],
   achievements : ["Top 800 / 31,000+ teams, OpenEnv India 2026", "2nd Prize, INNOVEX 2.0"],
   currentlyBuilding : "Projects that solve real-world problems 🌍",
