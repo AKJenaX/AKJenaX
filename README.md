@@ -113,4 +113,10 @@ At Samsung Innovation Campus, I worked on the part between the sensor and the da
   <img width="100%" alt="Animated snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/AKJenaX/AKJenaX/output/github-snake.svg">
 </picture>
 
+## 💬 Daily Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" alt="Random developer quote">
+</p>
+
 <p align="center">🌙　<a href="https://porfolio-anup.vercel.app/">Read the project stories</a>　·　<a href="mailto:jenaanupkumar824@gmail.com">Say hello</a></p>
