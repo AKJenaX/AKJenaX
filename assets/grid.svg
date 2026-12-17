@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<title>Anup Kumar Jena — Backend and full-stack developer in Bengaluru</title>
+<defs>
+ <linearGradient id="road"><stop stop-color="#090b11"/><stop offset="1" stop-color="#252830"/></linearGradient>
+ <linearGradient id="paint" x2="0" y2="1"><stop stop-color="#890010"/><stop offset=".22" stop-color="#ff243a"/><stop offset=".42" stop-color="#ff5150"/><stop offset=".55" stop-color="#e90024"/><stop offset="1" stop-color="#780015"/></linearGradient>
+ <linearGradient id="rubber" x2="0" y2="1"><stop stop-color="#040405"/><stop offset=".3" stop-color="#383a42"/><stop offset=".65" stop-color="#16171d"/><stop offset="1" stop-color="#020204"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" opacity=".08"/></pattern>
+ <pattern id="flag" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 0h14v14H0zm14 14h14v14H14z" fill="white"/></pattern>
+ <g id="wheel">
+  <rect x="-45" y="-28" width="90" height="56" rx="11" fill="url(#rubber)" stroke="#040406" stroke-width="3"/>
+  <path d="M-39 -24H39M-39 24H39" stroke="#e43041" stroke-width="2"/>
+  <path d="M-45 -12H45M-45 12H45" stroke="#060609" stroke-width="2"/>
+ </g>
+ <g id="side">
+  <path d="M-198 -20L-134 -70H-90L-55 -58H80L122 -22L100 0H-198" fill="#07080c" stroke="#474750"/>
+  <path d="M-230 0V-89H-177L-171 -52L-186 -34V0" fill="url(#rubber)" stroke="#050507" stroke-width="3"/>
+  <path d="M-224 0V-84H-213V0M-230 -88H-175" stroke="#ff1932" stroke-width="5"/>
+  <path d="M-171 0L-132 -69L-89 0M62 0L159 -74L119 0M200 0L161 -70" fill="none" stroke="#08090e" stroke-width="9"/>
+  <path d="M69 0L155 -62L127 0" stroke="#646570" fill="none"/>
+  <use href="#wheel" x="-128" y="-78"/><use href="#wheel" x="158" y="-78"/>
+  <path d="M207 0L218 -90L268 -94L264 -63L249 -36L248 0" fill="url(#rubber)" stroke="#050507" stroke-width="3"/>
+  <path d="M218 0L227 -82M230 0L240 -85" stroke="#73727c" stroke-width="2"/>
+  <path d="M243 0L247 -60L260 -81L252 -19V0M210 -96H273V-87H212" fill="#ff1831"/>
+  <path d="M-120 -8Q-69 -21 -38 -55L39 -55Q71 -54 65 -26L45 0H-120" fill="url(#paint)"/>
+  <path d="M-73 -23L-31 -49H45L23 -35L-36 -28Z" fill="#8e0015"/>
+  <path d="M48 -50Q69 -45 56 -29L30 -32Z" fill="#100c13"/>
+  <path d="M52 -20L74 -43" stroke="#ff3041" stroke-width="4"/><rect x="69" y="-53" width="10" height="23" rx="4" fill="#ff1433"/>
+ </g>
+ <style>
+ @media (prefers-reduced-motion:no-preference){
+ .speed{animation:pass 1.6s linear infinite}
+ .car{animation:steer 4s ease-in-out infinite}
+ }
+ @keyframes pass{to{stroke-dashoffset:600}}
+ @keyframes steer{50%{transform:translate(9px,-5px)}}
+ </style>
+</defs>
+<rect width="1200" height="360" rx="20" fill="url(#road)"/>
+<rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+<path d="M810 0H993L822 360H639ZM1011 0H1035L864 360H840Z" fill="#ee002b"/>
+<path d="M758 0H792L621 360H587Z" fill="#87061d"/>
+<path d="M555 0H583L412 360H384Z" fill="#fff" opacity=".025"/>
+<rect x="1100" width="56" height="360" fill="url(#flag)" opacity=".16"/>
+<g stroke="#fff" opacity=".42" class="speed" stroke-dasharray="88 132 200 180">
+ <path d="M560 66H1200M650 290H1200M543 240H1200M670 103H1200"/>
+ <path d="M590 77H1200M550 273H1200M586 163H1200" stroke-width="3" stroke-dashoffset="120"/>
+</g>
+<g transform="translate(866 180) rotate(-9)">
+ <g class="car">
+ <ellipse rx="260" ry="86" cy="10" opacity=".48"/>
+ <use href="#side"/><use href="#side" transform="scale(1 -1)"/>
+ <path d="M-191 -11L-82 -19Q-32 -35 56 -24L236 -9Q260 0 236 9L56 24Q-32 35 -82 19L-191 11Z" fill="url(#paint)"/>
+ <path d="M-162 0L-32 -10V10Z" fill="#ff6358"/>
+ <ellipse cx="19" rx="45" ry="21" fill="#090911" stroke="#ff6960" stroke-width="3"/>
+ <circle cx="9" r="16" fill="#ffe233"/><path d="M14 -14Q28 0 14 14" fill="none" stroke="#15161a" stroke-width="7"/>
+ <path d="M22 -20Q96 0 22 20M57 0H83" fill="none" stroke="#25262c" stroke-width="6"/>
+ <text x="111" y="9" font-family="Arial,sans-serif" font-weight="900" font-size="26" fill="white" font-style="italic">AK</text>
+ </g>
+</g>
+<g fill="#fafafa" font-family="Arial, sans-serif" font-weight="bold">
+ <path d="M54 42h14l-10 21H44zm20 0h14L78 63H64zm20 0h14L98 63H84z" fill="#ff2241"/>
+ <text x="124" y="60" font-size="18" letter-spacing="4">AKJENAX</text>
+ <g transform="translate(47 163) skewX(-11)" font-size="91" letter-spacing="-4">
+ <text>ANUP</text><text y="82" font-size="76">KUMAR JENA<tspan fill="#ff2040">.</tspan></text>
+ </g>
+ <text x="45" y="300" font-size="22" letter-spacing="1">BACKEND + FULL-STACK DEVELOPER</text>
+ <text x="46" y="332" font-size="16" letter-spacing="4" fill="#a5acbb">BENGALURU / INDIA</text>
+</g>
+</svg>
